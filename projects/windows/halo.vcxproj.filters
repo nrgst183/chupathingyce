@@ -1299,6 +1299,9 @@
     <ClCompile Include="$(HaloRoot)source\physics\physics_variables.c">
       <Filter>source\physics</Filter>
     </ClCompile>
+    <ClCompile Include="$(HaloRoot)source\physics\point_leaf_cache.c">
+      <Filter>source\physics</Filter>
+    </ClCompile>
     <ClCompile Include="$(HaloRoot)source\physics\point_physics.c">
       <Filter>source\physics</Filter>
     </ClCompile>
@@ -1336,6 +1339,9 @@
       <Filter>source\rasterizer</Filter>
     </ClCompile>
     <ClCompile Include="$(HaloRoot)source\rasterizer\rasterizer_transparent_geometry.c">
+      <Filter>source\rasterizer</Filter>
+    </ClCompile>
+    <ClCompile Include="$(HaloRoot)source\rasterizer\render_device_d3d8.c">
       <Filter>source\rasterizer</Filter>
     </ClCompile>
     <ClCompile Include="$(HaloRoot)source\rasterizer\xbox\rasterizer_xbox.c">
@@ -1665,6 +1671,9 @@
     <ClCompile Include="$(HaloRoot)port\linux\game\ammo_counter_lighting.c">
       <Filter>port\linux\game</Filter>
     </ClCompile>
+    <ClCompile Include="$(HaloRoot)port\linux\game\ark_mode.c">
+      <Filter>port\linux\game</Filter>
+    </ClCompile>
     <ClCompile Include="$(HaloRoot)port\linux\game\audio_probe.c">
       <Filter>port\linux\game</Filter>
     </ClCompile>
@@ -1716,6 +1725,12 @@
     <ClCompile Include="$(HaloRoot)port\linux\game\ce_functions.c">
       <Filter>port\linux\game</Filter>
     </ClCompile>
+    <ClCompile Include="$(HaloRoot)port\linux\game\ce_game.c">
+      <Filter>port\linux\game</Filter>
+    </ClCompile>
+    <ClCompile Include="$(HaloRoot)port\linux\game\ce_gearbox_maps.c">
+      <Filter>port\linux\game</Filter>
+    </ClCompile>
     <ClCompile Include="$(HaloRoot)port\linux\game\ce_hud.c">
       <Filter>port\linux\game</Filter>
     </ClCompile>
@@ -1725,10 +1740,19 @@
     <ClCompile Include="$(HaloRoot)port\linux\game\ce_models.c">
       <Filter>port\linux\game</Filter>
     </ClCompile>
+    <ClCompile Include="$(HaloRoot)port\linux\game\ce_objects.c">
+      <Filter>port\linux\game</Filter>
+    </ClCompile>
     <ClCompile Include="$(HaloRoot)port\linux\game\ce_repairs.c">
       <Filter>port\linux\game</Filter>
     </ClCompile>
+    <ClCompile Include="$(HaloRoot)port\linux\game\ce_replay.c">
+      <Filter>port\linux\game</Filter>
+    </ClCompile>
     <ClCompile Include="$(HaloRoot)port\linux\game\ce_resources.c">
+      <Filter>port\linux\game</Filter>
+    </ClCompile>
+    <ClCompile Include="$(HaloRoot)port\linux\game\ce_session.c">
       <Filter>port\linux\game</Filter>
     </ClCompile>
     <ClCompile Include="$(HaloRoot)port\linux\game\chat.c">
@@ -1741,6 +1765,9 @@
       <Filter>port\linux\game</Filter>
     </ClCompile>
     <ClCompile Include="$(HaloRoot)port\linux\game\content_audio.c">
+      <Filter>port\linux\game</Filter>
+    </ClCompile>
+    <ClCompile Include="$(HaloRoot)port\linux\game\content_bitmap_format.c">
       <Filter>port\linux\game</Filter>
     </ClCompile>
     <ClCompile Include="$(HaloRoot)port\linux\game\content_sha256.c">
@@ -1827,6 +1854,9 @@
     <ClCompile Include="$(HaloRoot)port\linux\game\halt_screen.c">
       <Filter>port\linux\game</Filter>
     </ClCompile>
+    <ClCompile Include="$(HaloRoot)port\linux\game\hit_sound.c">
+      <Filter>port\linux\game</Filter>
+    </ClCompile>
     <ClCompile Include="$(HaloRoot)port\linux\game\host_evidence.c">
       <Filter>port\linux\game</Filter>
     </ClCompile>
@@ -1866,6 +1896,9 @@
     <ClCompile Include="$(HaloRoot)port\linux\game\lua_chimera_api.c">
       <Filter>port\linux\game</Filter>
     </ClCompile>
+    <ClCompile Include="$(HaloRoot)port\linux\game\lua_chimera_text.c">
+      <Filter>port\linux\game</Filter>
+    </ClCompile>
     <ClCompile Include="$(HaloRoot)port\linux\game\lua_opensauce.c">
       <Filter>port\linux\game</Filter>
     </ClCompile>
@@ -1879,6 +1912,9 @@
       <Filter>port\linux\game</Filter>
     </ClCompile>
     <ClCompile Include="$(HaloRoot)port\linux\game\map_families.c">
+      <Filter>port\linux\game</Filter>
+    </ClCompile>
+    <ClCompile Include="$(HaloRoot)port\linux\game\map_kind.c">
       <Filter>port\linux\game</Filter>
     </ClCompile>
     <ClCompile Include="$(HaloRoot)port\linux\game\map_packs.c">
@@ -2064,10 +2100,19 @@
     <ClCompile Include="$(HaloRoot)port\linux\game\moderation_screen.c">
       <Filter>port\linux\game</Filter>
     </ClCompile>
+    <ClCompile Include="$(HaloRoot)port\linux\game\modern_lighting_scene.c">
+      <Filter>port\linux\game</Filter>
+    </ClCompile>
     <ClCompile Include="$(HaloRoot)port\linux\game\mods.c">
       <Filter>port\linux\game</Filter>
     </ClCompile>
     <ClCompile Include="$(HaloRoot)port\linux\game\move_log.c">
+      <Filter>port\linux\game</Filter>
+    </ClCompile>
+    <ClCompile Include="$(HaloRoot)port\linux\game\mpbots.c">
+      <Filter>port\linux\game</Filter>
+    </ClCompile>
+    <ClCompile Include="$(HaloRoot)port\linux\game\mpbots_lobby.c">
       <Filter>port\linux\game</Filter>
     </ClCompile>
     <ClCompile Include="$(HaloRoot)port\linux\game\msvc_comdat.c">
@@ -2112,7 +2157,16 @@
     <ClCompile Include="$(HaloRoot)port\linux\game\opence_welcome.c">
       <Filter>port\linux\game</Filter>
     </ClCompile>
+    <ClCompile Include="$(HaloRoot)port\linux\game\opensauce_bsp_sets.c">
+      <Filter>port\linux\game</Filter>
+    </ClCompile>
     <ClCompile Include="$(HaloRoot)port\linux\game\opensauce_map.c">
+      <Filter>port\linux\game</Filter>
+    </ClCompile>
+    <ClCompile Include="$(HaloRoot)port\linux\game\opensauce_maps.c">
+      <Filter>port\linux\game</Filter>
+    </ClCompile>
+    <ClCompile Include="$(HaloRoot)port\linux\game\opensauce_mod_sets.c">
       <Filter>port\linux\game</Filter>
     </ClCompile>
     <ClCompile Include="$(HaloRoot)port\linux\game\opensauce_postprocess.c">
@@ -2121,7 +2175,19 @@
     <ClCompile Include="$(HaloRoot)port\linux\game\opensauce_scripts.c">
       <Filter>port\linux\game</Filter>
     </ClCompile>
+    <ClCompile Include="$(HaloRoot)port\linux\game\opensauce_session.c">
+      <Filter>port\linux\game</Filter>
+    </ClCompile>
+    <ClCompile Include="$(HaloRoot)port\linux\game\opensauce_shader_extensions.c">
+      <Filter>port\linux\game</Filter>
+    </ClCompile>
+    <ClCompile Include="$(HaloRoot)port\linux\game\opensauce_survey.c">
+      <Filter>port\linux\game</Filter>
+    </ClCompile>
     <ClCompile Include="$(HaloRoot)port\linux\game\opensauce_transforms.c">
+      <Filter>port\linux\game</Filter>
+    </ClCompile>
+    <ClCompile Include="$(HaloRoot)port\linux\game\opensauce_units.c">
       <Filter>port\linux\game</Filter>
     </ClCompile>
     <ClCompile Include="$(HaloRoot)port\linux\game\pal_tags.c">
@@ -2173,6 +2239,9 @@
       <Filter>port\linux\game</Filter>
     </ClCompile>
     <ClCompile Include="$(HaloRoot)port\linux\game\server_browser.c">
+      <Filter>port\linux\game</Filter>
+    </ClCompile>
+    <ClCompile Include="$(HaloRoot)port\linux\game\spv3_initc.c">
       <Filter>port\linux\game</Filter>
     </ClCompile>
     <ClCompile Include="$(HaloRoot)port\linux\game\spv3_mode.c">
@@ -2262,6 +2331,9 @@
     <ClCompile Include="$(HaloRoot)port\linux\game\ui_map_list.c">
       <Filter>port\linux\game</Filter>
     </ClCompile>
+    <ClCompile Include="$(HaloRoot)port\linux\game\view_dark.c">
+      <Filter>port\linux\game</Filter>
+    </ClCompile>
     <ClCompile Include="$(HaloRoot)port\linux\game\voice_game.c">
       <Filter>port\linux\game</Filter>
     </ClCompile>
@@ -2304,6 +2376,9 @@
     <ClCompile Include="$(HaloRoot)port\linux\src\about.c">
       <Filter>port\linux\src</Filter>
     </ClCompile>
+    <ClCompile Include="$(HaloRoot)port\linux\src\ark_files.c">
+      <Filter>port\linux\src</Filter>
+    </ClCompile>
     <ClCompile Include="$(HaloRoot)port\linux\src\bink_ffmpeg.c">
       <Filter>port\linux\src</Filter>
     </ClCompile>
@@ -2328,7 +2403,40 @@
     <ClCompile Include="$(HaloRoot)port\linux\src\capture_clips.c">
       <Filter>port\linux\src</Filter>
     </ClCompile>
+    <ClCompile Include="$(HaloRoot)port\linux\src\ce_client.c">
+      <Filter>port\linux\src</Filter>
+    </ClCompile>
+    <ClCompile Include="$(HaloRoot)port\linux\src\ce_correction.c">
+      <Filter>port\linux\src</Filter>
+    </ClCompile>
+    <ClCompile Include="$(HaloRoot)port\linux\src\ce_deltas.c">
+      <Filter>port\linux\src</Filter>
+    </ClCompile>
+    <ClCompile Include="$(HaloRoot)port\linux\src\ce_game_state.c">
+      <Filter>port\linux\src</Filter>
+    </ClCompile>
+    <ClCompile Include="$(HaloRoot)port\linux\src\ce_input.c">
+      <Filter>port\linux\src</Filter>
+    </ClCompile>
     <ClCompile Include="$(HaloRoot)port\linux\src\ce_installer.c">
+      <Filter>port\linux\src</Filter>
+    </ClCompile>
+    <ClCompile Include="$(HaloRoot)port\linux\src\ce_join.c">
+      <Filter>port\linux\src</Filter>
+    </ClCompile>
+    <ClCompile Include="$(HaloRoot)port\linux\src\ce_map_checksum.c">
+      <Filter>port\linux\src</Filter>
+    </ClCompile>
+    <ClCompile Include="$(HaloRoot)port\linux\src\ce_objects_read.c">
+      <Filter>port\linux\src</Filter>
+    </ClCompile>
+    <ClCompile Include="$(HaloRoot)port\linux\src\ce_reader.c">
+      <Filter>port\linux\src</Filter>
+    </ClCompile>
+    <ClCompile Include="$(HaloRoot)port\linux\src\ce_settings.c">
+      <Filter>port\linux\src</Filter>
+    </ClCompile>
+    <ClCompile Include="$(HaloRoot)port\linux\src\ce_wire.c">
       <Filter>port\linux\src</Filter>
     </ClCompile>
     <ClCompile Include="$(HaloRoot)port\linux\src\clan_emblem.c">
@@ -2517,6 +2625,9 @@
     <ClCompile Include="$(HaloRoot)port\linux\src\menu_text_fit.c">
       <Filter>port\linux\src</Filter>
     </ClCompile>
+    <ClCompile Include="$(HaloRoot)port\linux\src\modern_lighting.c">
+      <Filter>port\linux\src</Filter>
+    </ClCompile>
     <ClCompile Include="$(HaloRoot)port\linux\src\networks.c">
       <Filter>port\linux\src</Filter>
     </ClCompile>
@@ -2589,6 +2700,9 @@
     <ClCompile Include="$(HaloRoot)port\linux\src\posix_mcc_preview.c">
       <Filter>port\linux\src</Filter>
     </ClCompile>
+    <ClCompile Include="$(HaloRoot)port\linux\src\posix_modern_lighting_rt.c">
+      <Filter>port\linux\src</Filter>
+    </ClCompile>
     <ClCompile Include="$(HaloRoot)port\linux\src\posix_steam_bridge.c">
       <Filter>port\linux\src</Filter>
     </ClCompile>
@@ -2620,6 +2734,9 @@
       <Filter>port\linux\src</Filter>
     </ClCompile>
     <ClCompile Include="$(HaloRoot)port\linux\src\social.c">
+      <Filter>port\linux\src</Filter>
+    </ClCompile>
+    <ClCompile Include="$(HaloRoot)port\linux\src\spv3_installer.c">
       <Filter>port\linux\src</Filter>
     </ClCompile>
     <ClCompile Include="$(HaloRoot)port\linux\src\steam_bridge_api.c">
